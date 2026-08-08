@@ -1,0 +1,47 @@
+Build the frontend for an AI Interview Simulator called "CODEX – AI Interview Simulator".
+
+Tech Stack:
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript
+- React Router
+- Axios
+
+Create a modern, responsive, professional UI for students and job seekers.
+
+Pages:
+1. Login
+2. Register
+3. Dashboard
+4. Candidate Profile
+5. Interview Selection
+6. Technical Interview
+7. HR Interview
+8. Interview Results
+9. Performance Dashboard
+10. Interview History
+11. Skill Improvement
+
+Features:
+- Candidate profile management
+- Select Technical or HR interview
+- Select technology
+- Select difficulty: Easy, Medium, Hard
+- Display AI-generated questions
+- Answer submission interface
+- Interview timer
+- Question progress indicator
+- Results with scores
+- AI feedback display
+- Strengths and weaknesses
+- Skill improvement recommendations
+- Interview history
+- Performance charts
+
+Connect all pages to backend REST APIs using Axios.
+
+Use reusable components and clean folder structure.
+Create loading states, error handling, form validation, responsive design, and a professional dashboard.
+
+Do not use hardcoded interview results. Fetch data from backend APIs.
